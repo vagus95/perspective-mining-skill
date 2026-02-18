@@ -1,0 +1,13 @@
+{
+  "name": "perspective-mining",
+  "version": "1.0.0",
+  "description": "观点挖掘/多视角解读助手 - 帮助内容创作者从单一话题中挖掘出多元、独特、有网感的写作视角",
+  "author": "yunshu",
+  "triggers": [
+    "观点挖掘",
+    "多视角分析",
+    "帮我分析这个话题",
+    "这个选题怎么写"
+  ],
+  "status": "active"
+}
